@@ -1,0 +1,13 @@
+__pycache__/
+captures/
+backups/
+XT360/
+*.exe
+/Launcher.cs
+*.spec
+*.pyc
+.release-env/
+.publish/
+build/
+dist/
+docs/PROJECT_STATUS.md
