@@ -1,6 +1,8 @@
 # Roxio Live
 
-Watch the yellow composite output of a vintage computer on a Windows 11 PC and record it to MP4. The preview shows the two RCA audio levels, even with listening turned off. Switch on **Sharp text** for a DOS screen or try **Picture → Softer blend** for color graphics.
+Roxio Live is a Windows 11 capture app for the Roxio Video Capture USB adapter. Preview NTSC composite video, monitor RCA audio and record to MP4.
+
+Connect video to the yellow jack and audio to white and red. Adjust the picture in the live preview and choose stereo, mono or video only. The two level meters stay active even when you mute local playback.
 
 [Download the Windows x64 ZIP and checksum](https://github.com/chjmartin2/roxio-live/releases/tag/v0.1.0) · [Capture notes](docs/DIRECT_CAPTURE.md) · [CGA Diagnostics](docs/CGA_DIAGNOSTICS.md)
 
@@ -27,6 +29,7 @@ To undo the association, uninstall only the matching MI_00 child in Device Manag
 - Choose **Mono · White** to send one white RCA input to both channels, **Stereo** for white and red, or **Video only**. **Listen** controls playback independently. The meters show the physical inputs. The app looks for the Windows line input named “Line (USB 2861 Device)” with an optional device number.
 - Use **Record** and **Stop** or **Ctrl+R**. Allow time and disk space for audio finalization. **Open captures** opens the folder next to the app.
 - Files use H.264 at 720 × 480 with a 4:3 display aspect ratio and a 59.94 fps time base. Audio uses 48 kHz AAC. Preview speed depends on the PC and signal. Picture adjustments affect both preview and recording.
+- For vintage computer capture, try **Sharp text** on a DOS screen or **Picture → Softer blend** on color graphics.
 - **Ctrl+D** opens optional CGA Diagnostics. This can save local field measurements, stills and silent clips. Scene recognition targets The Ninth Light.
 
 Testing used a non-interlaced 60 Hz computer signal. True interlaced video, long recording sync and monitoring latency still need testing. The app supports NTSC composite only. It is an independent project and does not install a system-wide webcam.
